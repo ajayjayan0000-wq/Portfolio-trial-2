@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101114">
+<meta name="description" content="Ajay Jayan — Performance marketing, digital strategy and measurable growth.">
+<title>Ajay Jayan — Performance Marketing & Digital Strategy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#101114;--surface:#17191e;--surface2:#1d2027;--ink:#f3f1eb;
+  --muted:#a2a4aa;--line:rgba(255,255,255,.12);--accent:#c6f36a;
+  --accent2:#a8d94f;--orange:#ff855e;--max:1200px;
+  --mono:"DM Mono",monospace;--display:"Space Grotesk",sans-serif;--body:"Manrope",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.7;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.15'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+button,a{-webkit-tap-highlight-color:transparent}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+::selection{background:var(--accent);color:#111}
+.container{width:min(var(--max),calc(100% - 64px));margin:auto}
+.eyebrow{font:11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:22px;height:1px;background:currentColor}
+.site-header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:20}
+.brand{font:700 19px var(--display);letter-spacing:-.06em}
+.brand span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:34px}
+.nav-links a{font-size:12px;color:var(--muted);transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta{border:1px solid var(--line);padding:10px 16px;border-radius:3px;color:var(--ink)!important}
+.menu-toggle{display:none;background:none;border:0;color:var(--ink);font-size:24px}
+.hero{min-height:690px;padding:86px 0 72px;position:relative;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:30px}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(198,243,106,.10),transparent 68%);right:4%;top:10%;pointer-events:none}
+.hero-copy{position:relative;z-index:2}
+.availability{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid var(--line);border-radius:99px;color:#c7c8c2;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase;margin:24px 0 27px}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px rgba(198,243,106,.1);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(198,243,106,0)}}
+h1{font:600 clamp(54px,7.2vw,100px)/.94 var(--display);letter-spacing:-.085em;margin:0;max-width:720px}
+h1 .outline{color:transparent;-webkit-text-stroke:1px rgba(243,241,235,.7)}
+h1 .accent{color:var(--accent)}
+.hero-lead{max-width:520px;color:var(--muted);font-size:15px;line-height:1.9;margin:28px 0 30px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;gap:14px;padding:14px 19px;background:var(--accent);color:#11140c;font-weight:800;font-size:12px;border:1px solid var(--accent);transition:transform .25s,background .25s}
+.button:hover{transform:translateY(-4px);background:#d8ff83}
+.button.secondary{background:transparent;color:var(--ink);border-color:var(--line)}
+.button.secondary:hover{border-color:var(--accent);color:var(--accent)}
+.button .arrow{font-size:17px;line-height:1}
+.hero-note{font:10px var(--mono);color:#777b82;margin-top:35px;letter-spacing:.05em}
+.robot-stage{height:500px;position:relative;z-index:2;display:grid;place-items:center;perspective:1000px}
+.robot-orbit{position:absolute;width:min(430px,90%);aspect-ratio:1;border:1px solid rgba(198,243,106,.19);border-radius:50%;animation:orbit 24s linear infinite}
+.robot-orbit:before,.robot-orbit:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.08);border-radius:50%;inset:35px}
+.robot-orbit:after{inset:75px;border-style:dashed}
+.orbit-dot{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--accent);top:13%;left:16%;box-shadow:0 0 18px var(--accent)}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.robot{width:265px;height:330px;position:relative;transform-style:preserve-3d;animation:robotFloat 5s ease-in-out infinite;filter:drop-shadow(0 28px 28px rgba(0,0,0,.45));transition:transform .25s ease-out}
+@keyframes robotFloat{0%,100%{translate:0 0}50%{translate:0 -17px}}
+.robot-shadow{position:absolute;width:230px;height:34px;bottom:42px;border-radius:50%;background:rgba(0,0,0,.45);filter:blur(15px);animation:shadow 5s ease-in-out infinite}
+@keyframes shadow{50%{transform:scale(.8);opacity:.55}}
+.robot-head{position:absolute;width:210px;height:178px;left:27px;top:26px;border-radius:46% 46% 42% 42%;background:linear-gradient(145deg,#f4f5ee 0%,#b9c0b7 43%,#7e8984 100%);border:2px solid #f8fff0;box-shadow:inset -13px -15px 22px rgba(0,0,0,.24),inset 8px 8px 16px rgba(255,255,255,.8),0 15px 30px rgba(0,0,0,.25);z-index:3}
+.robot-head:before{content:"";position:absolute;width:34px;height:26px;left:-22px;top:68px;border-radius:12px 4px 4px 12px;background:linear-gradient(90deg,#69746e,#dbe0d5);border:2px solid #e9eee4}
+.robot-head:after{content:"";position:absolute;width:34px;height:26px;right:-22px;top:68px;border-radius:4px 12px 12px 4px;background:linear-gradient(90deg,#dbe0d5,#69746e);border:2px solid #e9eee4}
+.robot-face{position:absolute;inset:36px 20px 32px;border-radius:35px;background:linear-gradient(145deg,#182027,#090e13);box-shadow:inset 0 0 20px #000,0 0 0 3px rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;gap:34px;overflow:hidden}
+.robot-face:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.15),transparent 40%);pointer-events:none}
+.eye{width:23px;height:31px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px rgba(198,243,106,.8),0 0 30px rgba(198,243,106,.45);animation:blink 5s infinite;transform-origin:center}
+@keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.08)}}
+.robot-mouth{position:absolute;bottom:18px;width:30px;height:3px;background:#8aa84c;border-radius:5px;opacity:.8}
+.robot-neck{position:absolute;top:195px;left:112px;width:42px;height:28px;background:linear-gradient(90deg,#68736d,#e2e6dc,#78837b);z-index:1}
+.robot-body{position:absolute;left:47px;top:211px;width:170px;height:108px;border-radius:48px 48px 35px 35px;background:linear-gradient(145deg,#e7ebe1,#a4ada3 60%,#707c75);border:2px solid #f4f7ee;box-shadow:inset -12px -10px 18px rgba(0,0,0,.22),inset 7px 7px 15px rgba(255,255,255,.7)}
+.robot-core{position:absolute;left:66px;top:27px;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle,#e5ff9e 0 12%,#a4d94b 30%,#47612c 75%);box-shadow:0 0 20px rgba(198,243,106,.6)}
+.robot-arm{position:absolute;top:225px;width:28px;height:82px;border-radius:20px;background:linear-gradient(90deg,#7a857e,#eef1e7,#89938b);transform-origin:top center}
+.robot-arm.left{left:25px;transform:rotate(18deg);animation:armLeft 4s ease-in-out infinite}
+.robot-arm.right{right:17px;transform:rotate(-22deg);animation:armRight 4.5s ease-in-out infinite}
+@keyframes armLeft{50%{transform:rotate(32deg)}}
+@keyframes armRight{50%{transform:rotate(-35deg)}}
+.robot-label{position:absolute;right:-3px;bottom:50px;font:10px var(--mono);letter-spacing:.12em;color:#81868b;text-transform:uppercase}
+.robot-label:before{content:"";display:inline-block;width:25px;height:1px;background:var(--accent);vertical-align:middle;margin-right:9px}
+.hero-index{position:absolute;right:0;bottom:35px;font:10px var(--mono);color:#6f7379;letter-spacing:.1em}
+.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:18px 0;background:#14161a}
+.ticker-track{display:flex;width:max-content;animation:ticker 34s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker span{font:12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#d4d5ce;padding:0 26px;white-space:nowrap}
+.ticker b{color:var(--accent);font-weight:400}
+@keyframes ticker{to{transform:translateX(-50%)}}
+.section{padding:112px 0;border-bottom:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:55px}
+.section-title{font:600 clamp(38px,5vw,62px)/1 var(--display);letter-spacing:-.07em;margin:15px 0 0}
+.section-intro{max-width:330px;color:var(--muted);font-size:13px;margin:0}
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.service{min-height:210px;padding:28px 30px;background:var(--surface);border:1px solid var(--line);position:relative;overflow:hidden;transition:border-color .3s,transform .3s,background .3s}
+.service:hover{border-color:rgba(198,243,106,.55);transform:translateY(-5px);background:#1b1e23}
+.service-top{display:flex;justify-content:space-between;align-items:center;color:#747981;font:10px var(--mono)}
+.service-icon{font-size:20px;color:var(--accent)}
+.service h3{font:600 25px var(--display);letter-spacing:-.04em;margin:30px 0 8px}
+.service p{max-width:460px;color:var(--muted);font-size:13px;margin:0}
+.service:after{content:"";position:absolute;width:130px;height:130px;border:1px solid rgba(198,243,106,.08);border-radius:50%;right:-55px;bottom:-70px;transition:transform .4s}
+.service:hover:after{transform:scale(1.8)}
+.experience-list{border-top:1px solid var(--line)}
+.experience{display:grid;grid-template-columns:190px 1fr;gap:38px;padding:34px 0;border-bottom:1px solid var(--line);transition:padding .25s}
+.experience:hover{padding-left:12px}
+.exp-date{font:10px var(--mono);color:var(--accent);letter-spacing:.08em;text-transform:uppercase;padding-top:7px}
+.exp-role{font:600 26px/1.2 var(--display);letter-spacing:-.04em;margin:0}
+.exp-company{color:#c4c6bf;font-size:13px;margin:7px 0 17px}
+.exp-details{margin:0;padding-left:18px;color:var(--muted);font-size:13px;display:grid;grid-template-columns:1fr 1fr;gap:8px 30px}
+.exp-details li::marker{color:var(--accent)}
+.feature-exp{background:linear-gradient(110deg,rgba(198,243,106,.08),transparent 75%);padding-left:22px;padding-right:22px}
+.stats-section{background:var(--accent);color:#11140c;padding:70px 0}
+.stats-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:45px}
+.stats-head .eyebrow{color:#33431e}
+.stats-head .eyebrow:before{background:#33431e}
+.stats-head p{font:11px var(--mono);color:#485b2b;margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}
+.stat{border-left:1px solid rgba(17,20,12,.22);padding-left:22px}
+.stat strong{display:block;font:600 clamp(43px,6vw,72px)/1 var(--display);letter-spacing:-.08em}
+.stat span{display:block;font-size:11px;color:#394628;margin-top:12px;max-width:140px;line-height:1.5}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.about-col h3{font:600 22px var(--display);margin:0 0 22px;letter-spacing:-.04em}
+.info-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.info-list li{padding:16px 0;border-bottom:1px solid var(--line);font-size:13px}
+.info-list small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.cert-list li{display:flex;justify-content:space-between;gap:15px}
+.cert-list small{max-width:55%;text-align:right;margin:0}
+.contact-section{padding:100px 0 110px;position:relative;overflow:hidden}
+.contact-panel{padding:64px;background:var(--surface);border:1px solid var(--line);position:relative;overflow:hidden}
+.contact-panel:after{content:"AJ";position:absolute;right:20px;bottom:-105px;font:700 300px/.9 var(--display);letter-spacing:-.12em;color:rgba(255,255,255,.025);pointer-events:none}
+.contact-panel>*{position:relative;z-index:1}
+.contact-title{font:600 clamp(42px,6vw,76px)/.98 var(--display);letter-spacing:-.08em;max-width:700px;margin:20px 0 18px}
+.contact-title span{color:var(--accent)}
+.contact-copy{color:var(--muted);font-size:14px;margin:0 0 28px}
+.contact-links{display:flex;flex-wrap:wrap;gap:12px}
+.contact-meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:38px;color:#858990;font:10px var(--mono)}
+.footer{padding:24px 0 35px;display:flex;justify-content:space-between;gap:20px;color:#777b82;font:10px var(--mono);letter-spacing:.04em}
+.footer a{transition:color .2s}.footer a:hover{color:var(--accent)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:none}
+.delay-1{transition-delay:.08s}.delay-2{transition-delay:.16s}.delay-3{transition-delay:.24s}
+.cursor-glow{position:fixed;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(198,243,106,.055),transparent 68%);pointer-events:none;z-index:0;transform:translate(-50%,-50%);opacity:0;transition:opacity .3s}
+@media(hover:hover){body:hover .cursor-glow{opacity:1}}
+@media(max-width:900px){
+ .hero{grid-template-columns:1fr  .8fr;min-height:620px}.robot-stage{transform:scale(.86);transform-origin:center}
+ .container{width:min(var(--max),calc(100% - 44px))}
+ .section{padding:85px 0}.experience{grid-template-columns:145px 1fr;gap:22px}
+}
+@media(max-width:680px){
+ .container{width:calc(100% - 38px)}
+ .site-header{height:70px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:69px;left:-19px;right:-19px;background:#17191e;padding:22px 20px 26px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:20px}
+ .nav-links.open{display:flex}.nav-cta{display:none}
+ .hero{display:flex;flex-direction:column;align-items:stretch;padding:68px 0 35px;gap:0;min-height:0}
+ h1{font-size:clamp(55px,14vw,82px)}
+ .hero-lead{font-size:13px;margin:22px 0}
+ .robot-stage{height:380px;transform:none;margin-top:12px}
+ .robot{transform:scale(.82);animation:robotFloat 5s ease-in-out infinite}
+ .robot-orbit{width:320px}.hero-index{bottom:0}
+ .section{padding:72px 0}.section-head{display:block;margin-bottom:34px}.section-intro{margin-top:18px}
+ .services-grid{grid-template-columns:1fr}.service{min-height:190px}
+ .experience{grid-template-columns:1fr;gap:10px;padding:27px 0}.exp-details{grid-template-columns:1fr;gap:6px}
+ .stats-section{padding:55px 0}.stats-head{display:block}.stats-head p{margin-top:12px}
+ .stats{grid-template-columns:1fr 1fr;gap:30px 15px}.stat{padding-left:14px}
+ .about-grid{grid-template-columns:1fr;gap:45px}.cert-list li{display:block}.cert-list small{max-width:none;text-align:left;margin-top:5px}
+ .contact-section{padding:70px 0}.contact-panel{padding:34px 24px}.contact-panel:after{font-size:190px;bottom:-65px}
+ .contact-meta{gap:12px 20px}.footer{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ .reveal{opacity:1;transform:none}.cursor-glow{display:none}
+}
+</style>
+</head>
+<body>
+<div class="cursor-glow" aria-hidden="true"></div>
+<div class="container">
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Ajay Jayan home">AJAY<span>.</span>JAYAN</a>
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="nav-links" aria-label="Main navigation">
+    <a href="#services">Expertise</a><a href="#work">Experience</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <a class="nav-cta" href="mailto:ajayjayan0000@gmail.com">Let's talk ↗</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-copy">
+  <div class="eyebrow">Performance marketing · Digital strategy</div>
+  <div class="availability"><i class="pulse"></i> Building measurable growth</div>
+  <h1>Make every<br><span class="outline">click</span> count<span class="accent">.</span></h1>
+  <p class="hero-lead">I’m Ajay Jayan, a performance marketing and digital strategy manager in Kollam, Kerala. I build measurable campaigns across Meta Ads, Google Ads, SEO and analytics for brands across the GCC, UAE and UK.</p>
+  <div class="hero-actions"><a class="button" href="#work">Explore my work <span class="arrow">↗</span></a><a class="button secondary" href="#contact">Get in touch <span class="arrow">↗</span></a></div>
+  <p class="hero-note">STRATEGY FIRST. PERFORMANCE ALWAYS.</p>
+ </div>
+ <div class="robot-stage" aria-label="Decorative animated robot">
+  <div class="robot-orbit"><span class="orbit-dot"></span></div>
+  <div class="robot-shadow"></div>
+  <div class="robot" id="robot">
+   <div class="robot-head"><div class="robot-face"><span class="eye"></span><span class="eye"></span><span class="robot-mouth"></span></div></div>
+   <div class="robot-neck"></div><div class="robot-body"><div class="robot-core"></div></div>
+   <div class="robot-arm left"></div><div class="robot-arm right"></div>
+  </div>
+  <div class="robot-label">Growth assistant / 001</div>
+ </div>
+ <div class="hero-index">01 — 05 / PORTFOLIO</div>
+</section>
+</main>
+</div>
+
+<div class="ticker" aria-label="Areas of expertise"><div class="ticker-track">
+ <span>Meta Ads <b>✳</b></span><span>Google Ads <b>✳</b></span><span>SEO <b>✳</b></span><span>GA4 <b>✳</b></span><span>Tag Manager <b>✳</b></span><span>Meta CAPI <b>✳</b></span><span>Attribution <b>✳</b></span><span>HubSpot <b>✳</b></span><span>Power BI <b>✳</b></span>
+ <span>Meta Ads <b>✳</b></span><span>Google Ads <b>✳</b></span><span>SEO <b>✳</b></span><span>GA4 <b>✳</b></span><span>Tag Manager <b>✳</b></span><span>Meta CAPI <b>✳</b></span><span>Attribution <b>✳</b></span><span>HubSpot <b>✳</b></span><span>Power BI <b>✳</b></span>
+</div></div>
+
+<div class="container">
+<section class="section" id="services">
+ <div class="section-head reveal"><div><div class="eyebrow">01 / What I do</div><h2 class="section-title">The work behind<br>the growth.</h2></div><p class="section-intro">Connecting strategy, creative execution and data to turn marketing activity into business outcomes.</p></div>
+ <div class="services-grid">
+  <article class="service reveal"><div class="service-top"><span>01 — ACQUISITION</span><span class="service-icon">↗</span></div><h3>Paid media</h3><p>Meta Ads and Google Ads across Search, Display, YouTube and Performance Max. Remarketing, budget optimisation and A/B testing.</p></article>
+  <article class="service reveal delay-1"><div class="service-top"><span>02 — DISCOVERY</span><span class="service-icon">⌕</span></div><h3>SEO & visibility</h3><p>Technical, on-page and international SEO. Keyword research and content strategy with SEMrush, Ahrefs and Search Console.</p></article>
+  <article class="service reveal"><div class="service-top"><span>03 — INTELLIGENCE</span><span class="service-icon">⌁</span></div><h3>Analytics & tracking</h3><p>GA4, Google Tag Manager, attribution modelling and Meta Conversions API setups. Reporting in Power BI.</p></article>
+  <article class="service reveal delay-1"><div class="service-top"><span>04 — RETENTION</span><span class="service-icon">◎</span></div><h3>CRM & email</h3><p>HubSpot, lead nurturing, email se
